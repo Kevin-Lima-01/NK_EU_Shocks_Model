@@ -1,0 +1,23 @@
+Starting Dynare (version 7-unstable-2025-05-29-1604-9e8427e7).
+Calling Dynare with arguments: none
+Preprocessing time: 0h00m00s.
+
+STEADY-STATE RESULTS:
+
+x   		 0
+pi  		 0
+i   		 0.0025
+v_i 		 0
+
+EIGENVALUES:
+         Modulus             Real        Imaginary
+          0.6496           0.6496                0
+             0.7              0.7                0
+           1.113            1.113                0
+           1.179            1.179                0
+
+There are 2 eigenvalue(s) larger than 1 in modulus for 2 forward-looking variable(s)
+The rank condition is verified.
+
+Initial value of the log posterior (or likelihood): -1927398.2829
+Total computing time : 0h00m08s
